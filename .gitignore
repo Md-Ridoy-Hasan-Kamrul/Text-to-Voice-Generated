@@ -3,4 +3,4 @@ dist
 *.wav
 *.mp3
 .DS_Store
-.env
+config.bat
