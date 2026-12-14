@@ -1,0 +1,233 @@
+.page {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+
+.hero {
+  max-width: 680px;
+  margin-bottom: 28px;
+}
+
+.mark {
+  margin: 0 0 8px;
+  font-family: Fraunces, "Noto Sans Bengali", serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-size: 0.95rem;
+}
+
+h1 {
+  margin: 0;
+  font-family: Fraunces, "Noto Sans Bengali", serif;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  font-weight: 560;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.lede {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.composer,
+.voices {
+  background: rgba(27, 24, 20, 0.88);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+}
+
+.composer label,
+.voice-head h2 {
+  display: block;
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  min-height: 220px;
+  resize: vertical;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #100e0b;
+  padding: 14px 16px;
+  line-height: 1.75;
+  outline: none;
+}
+
+textarea:focus,
+select:focus,
+.card:focus-visible,
+.chip:focus-visible,
+.primary:focus-visible,
+.download:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.composer-row,
+.actions,
+.voice-head,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.composer-row {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.style {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--muted);
+}
+
+select {
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #100e0b;
+  padding: 8px 12px;
+}
+
+.count,
+.hint,
+.card-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.actions {
+  margin-top: 16px;
+}
+
+.primary,
+.download {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.primary {
+  background: linear-gradient(180deg, var(--gold-2), var(--gold));
+  color: #2a1c08;
+}
+
+.primary:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.download {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.download.is-disabled {
+  opacity: 0.4;
+}
+
+.error {
+  margin: 14px 0 0;
+  color: var(--danger);
+  line-height: 1.6;
+}
+
+.player {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.hint {
+  margin: 16px 0 0;
+}
+
+.voice-head {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.voice-head h2 {
+  margin: 0;
+}
+
+.chip {
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  padding: 6px 10px;
+  color: var(--muted);
+}
+
+.chip.is-on {
+  background: rgba(231, 177, 90, 0.16);
+  color: var(--gold-2);
+  border-color: rgba(231, 177, 90, 0.45);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  max-height: 560px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.card {
+  text-align: left;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #14110e;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card.is-selected {
+  border-color: rgba(231, 177, 90, 0.8);
+  background: rgba(231, 177, 90, 0.1);
+}
+
+.card-name {
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .studio,
+  .grid,
+  .voice-head,
+  .composer-row {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .voice-head,
+  .composer-row,
+  .actions,
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

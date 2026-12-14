@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  --bg: #12100d;
+  --bg-2: #1b1814;
+  --line: rgba(244, 228, 204, 0.12);
+  --ink: #f6f0e6;
+  --muted: #b3a694;
+  --gold: #e7b15a;
+  --gold-2: #ffd89a;
+  --clay: #d86a45;
+  --ok: #8fbf8a;
+  --danger: #ffb4a2;
+  font-family: "Noto Sans Bengali", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 420px at 8% -10%, rgba(231, 177, 90, 0.18), transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, rgba(216, 106, 69, 0.16), transparent 55%),
+    var(--bg);
+}
+
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}

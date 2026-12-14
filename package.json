@@ -1,0 +1,11 @@
+{
+  "name": "text-voice",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
